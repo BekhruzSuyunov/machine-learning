@@ -13,6 +13,7 @@ venv/
 # Model weights
 *.pt
 *.pth
+*.joblib
 checkpoints/
 
 # Secrets

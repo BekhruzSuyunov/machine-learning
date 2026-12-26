@@ -1,14 +1,32 @@
 # Machine Learning
 
-My homework solutions from the machine learning stage at MAAB Academy. The course material is in [ai-roadmap](https://github.com/azatovhikmatyor/ai-roadmap).
+Homework solutions from the machine learning stage at MAAB Academy. The course material is in [ai-roadmap](https://github.com/azatovhikmatyor/ai-roadmap).
 
-| Folder | Topic | Task |
-| --- | --- | --- |
-| `01_data_preprocessing` | Missing values, encoding, scaling, new features | [Task](https://github.com/azatovhikmatyor/ai-roadmap/blob/main/content/ml/preprocessing/homework.ipynb) |
-| `02_simple_linear_regression` | Regression by formula and with scikit-learn | [Task](https://github.com/azatovhikmatyor/ai-roadmap/blob/main/content/ml/supervised/01%20simple%20linear%20regression/homework.ipynb) |
-| `03_multiple_linear_regression` | House prices from several features | [Task](https://github.com/azatovhikmatyor/ai-roadmap/blob/main/content/ml/supervised/02%20multiple%20linear%20regression/homework.ipynb) |
-| `04_polynomial_regression` | Polynomial features on the diabetes dataset | |
-| `05_regularization` | Ridge and Lasso on California housing | [Task](https://github.com/azatovhikmatyor/ai-roadmap/blob/main/content/ml/supervised/04%20regularisation/homework.ipynb) |
-| `06_logistic_regression` | Heart disease prediction | [Task](https://github.com/azatovhikmatyor/ai-roadmap/blob/main/content/ml/supervised/05%20logistic%20regression/homework.ipynb) |
+Folder numbers follow the course lessons. Notebooks (`main.ipynb`) include their results; the other folders have a Python script.
 
-Each folder has one notebook, `main.ipynb`, with the code and its results.
+| Folder | Topic |
+| --- | --- |
+| `01_titanic_exploration` | Exploring and cleaning the Titanic dataset |
+| `02_data_preprocessing` | Missing values, encoding, scaling, new features |
+| `03_simple_linear_regression` | Regression by formula and with scikit-learn |
+| `04_multiple_linear_regression` | House prices from several features |
+| `05_polynomial_regression` | Polynomial features on the diabetes dataset |
+| `06_gradient_descent` | Batch, mini-batch and stochastic gradient descent for car prices |
+| `07_regularization` | Ridge and Lasso on California housing |
+| `08_logistic_regression` | Heart disease prediction |
+| `09_classification_metrics` | Evaluating a breast cancer classifier |
+| `11_cross_validation` | Cross-validation and grid search on the wine dataset |
+| `13_bernoulli_naive_bayes` | SMS spam classification |
+| `15_support_vector_machines` | Handwritten digits with SVM |
+| `16_k_nearest_neighbors` | Customer churn prediction |
+| `17_decision_tree_theory` | Short answers on decision tree theory |
+| `18_decision_tree` | Iris classification |
+| `19_random_forest` | Wine quality prediction |
+| `20_voting_classifier` | Hard and soft voting |
+| `21_boosting_and_stacking` | AdaBoost, gradient boosting and stacking |
+| `22_fastapi_basics` | A small API with request validation |
+| `23_model_deployment_fastapi` | Serving a trained model with FastAPI |
+| `24_dimensionality_reduction` | PCA and t-SNE |
+| `25_pca_from_scratch` | PCA class written with NumPy |
+| `27_dbscan` | Density-based clustering |
+| `28_image_classification` | CIFAR-10 with ensemble models |
