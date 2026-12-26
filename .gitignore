@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# Model weights
+*.pt
+*.pth
+checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Experiments
+runs/
+wandb/
