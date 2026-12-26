@@ -15,8 +15,11 @@ Folder numbers follow the course lessons. Notebooks (`main.ipynb`) include their
 | `07_regularization` | Ridge and Lasso on California housing |
 | `08_logistic_regression` | Heart disease prediction |
 | `09_classification_metrics` | Evaluating a breast cancer classifier |
+| `10_multiclass_classification` | Handwritten digits with logistic regression and SVM * |
 | `11_cross_validation` | Cross-validation and grid search on the wine dataset |
+| `12_pipelines` | Preprocessing by hand and with a pipeline * |
 | `13_bernoulli_naive_bayes` | SMS spam classification |
+| `14_gaussian_multinomial_naive_bayes` | Gaussian and multinomial Naive Bayes * |
 | `15_support_vector_machines` | Handwritten digits with SVM |
 | `16_k_nearest_neighbors` | Customer churn prediction |
 | `17_decision_tree_theory` | Short answers on decision tree theory |
@@ -28,5 +31,8 @@ Folder numbers follow the course lessons. Notebooks (`main.ipynb`) include their
 | `23_model_deployment_fastapi` | Serving a trained model with FastAPI |
 | `24_dimensionality_reduction` | PCA and t-SNE |
 | `25_pca_from_scratch` | PCA class written with NumPy |
+| `26_kmeans_from_scratch` | KMeans class written with NumPy * |
 | `27_dbscan` | Density-based clustering |
 | `28_image_classification` | CIFAR-10 with ensemble models |
+
+\* Written with AI help.
